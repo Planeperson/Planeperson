@@ -8,3 +8,7 @@ https://github.com/Planeperson/programmingteam6
 
 
 Calculator project
+
+https://github.com/Planeperson/Calculator
+
+<img width="177" height="190" alt="image" src="https://github.com/user-attachments/assets/0a482f7c-8777-4bb5-be72-e8ab3f3816b9" />
