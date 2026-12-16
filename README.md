@@ -22,3 +22,8 @@ https://github.com/Planeperson/grade
 <img width="395" height="208" alt="Screenshot 2026-12-16 at 7 31 06 AM" src="https://github.com/user-attachments/assets/8b62028d-55cb-49ee-83f9-ee5604745477" />
 
 
+computer history timeline project
+
+https://github.com/Planeperson/computer-history
+
+<img width="1075" height="392" alt="Screenshot 2026-12-16 at 7 38 02 AM" src="https://github.com/user-attachments/assets/33b4f59b-0b22-4305-9cee-c76ebcdb78b1" />
